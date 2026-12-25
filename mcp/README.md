@@ -12,7 +12,7 @@ node mcp/server.mjs
 MCP クライアントの設定の例（パスは自分の場所に直す）:
 
 ```json
-{ "mcpServers": { "squat": { "command": "node", "args": ["/絶対パス/work_d_squat/mcp/server.mjs"] } } }
+{ "mcpServers": { "squat": { "command": "node", "args": ["/絶対パス/squat-reservoir-counter/mcp/server.mjs"] } } }
 ```
 
 ## 道具
