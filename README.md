@@ -40,4 +40,4 @@
 ## 公開について
 - ヒーローズ・リーグ 2026 に出す試作です。画面は https://driedsandwich.github.io/squat-reservoir-counter/ で開けます（スマホのセンサーは https の頁でだけ使えます）。
 - 加速度のデータはその端末のブラウザの中だけで使い、外へ送りません。
-- コードのライセンスは未定です。
+- コードと文は [MIT License](LICENSE) です。
