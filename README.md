@@ -12,7 +12,6 @@
 | `app/llms.txt` | AI 向けの短い説明 |
 | `mcp/server.mjs`・`mcp/README.md` | MCP の stdio サーバーと説明 |
 | `test/test.mjs`・`test/mcp_session.mjs` | 計算の試験・MCP を実際に起こす確かめ |
-| `shots/` | 撮った画面（390x844 と 1440x900）と撮影用の頁 `cap.html` |
 
 ## 使い方
 
